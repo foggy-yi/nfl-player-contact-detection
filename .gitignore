@@ -1,0 +1,24 @@
+# Local data and generated artifacts
+/dataset/
+/weights/
+/outputs/
+/submission_bundle/
+/submission_bundle.zip
+/submission.csv
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments and IDE settings
+/.venv-gpu/
+/.venv/
+/venv/
+/.idea/
+/.env
+/.env.*
+
+# Local session records
+/CURRENT_PROGRESS.md
+/PAUSE_STATE.md
